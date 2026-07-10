@@ -1,0 +1,1 @@
+import{j as s}from"./jsx-runtime-BjG_zV1W.js";function e({children:t}){return s.jsx("p",{className:"mt-3 text-sm text-slate-500 sm:text-base",children:t})}e.__docgenInfo={description:"",methods:[],displayName:"StatusText"};export{e as S};

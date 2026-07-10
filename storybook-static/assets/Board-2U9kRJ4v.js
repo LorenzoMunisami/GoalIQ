@@ -1,0 +1,1 @@
+import{j as a}from"./jsx-runtime-BjG_zV1W.js";import{S as d}from"./Square-BxkNM2vj.js";function m({board:s,onSquareClick:e,disabled:i}){return a.jsx("div",{className:"mt-8 grid grid-cols-3 gap-4",children:s.map((r,o)=>a.jsx(d,{value:r,onClick:()=>e(o),disabled:i||!!r,label:`Square ${o+1}`},o))})}m.__docgenInfo={description:"",methods:[],displayName:"Board"};export{m as B};

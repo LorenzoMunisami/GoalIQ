@@ -1,0 +1,1 @@
+import{j as e}from"./jsx-runtime-BjG_zV1W.js";function s({children:t}){return e.jsx("h1",{className:"text-3xl font-semibold tracking-tight text-slate-900 sm:text-4xl",children:t})}s.__docgenInfo={description:"",methods:[],displayName:"Heading"};export{s as H};
